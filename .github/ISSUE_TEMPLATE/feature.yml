@@ -1,0 +1,21 @@
+name: Suggest a Feature
+description: Describe something that would help you write or organize your work in Morrow.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Use sample material when describing your workflow.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What Are You Trying to Do?
+      description: Describe your workflow and where you get stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What Would Help?
+      description: Describe the change you would like to see and how you would use it.
+    validations:
+      required: true

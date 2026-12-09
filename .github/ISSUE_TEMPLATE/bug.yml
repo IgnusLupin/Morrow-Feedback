@@ -1,0 +1,36 @@
+name: Report a Bug
+description: Tell us what went wrong in Morrow.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Use sample material and remove private information from screenshots. Email morrow@reincorporated.com for reports involving private files or security.
+  - type: input
+    id: revision
+    attributes:
+      label: Morrow Version or Installed Revision
+      description: Look under Morrow Menu → About Morrow.
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows Version
+      placeholder: Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: List the actions that led to the problem. A sample workspace is enough.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and Actual Behavior
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
